@@ -2,9 +2,13 @@
 
 A tiny program that writes tomorrow's BTC call: direction, one 24-hour catalyst, one exact invalidation level.
 
-Entry: BTC slides to $45,500 by the 19:00 UTC FOMC close: the $115 million short squeeze that lifted price 19% off $40,832 is spent and spot bids never arrived, so a 25bp hike plus a higher 2027 dot plot strips the last bid. Dead on a 1h close above $48,766.
+Entry: BTC fades to $45,500 into the 19:00 UTC FOMC decision: the 19% rebound was $115 million of short liquidations, not spot demand, so a 25bp hike with a hawkish 2027 dot plot finds no bid. Dead on a 1h close above $48,766.
 
 [![bounty](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
+
+## Proxy test
+
+No pairwise win is claimed from the house judge (all routes to z-ai/glm-5.3-flash were down on 8 Dec), so the call was tested against v1 with the judge brief quoted verbatim from RULES.txt, both orders, margin scoring 0.5 + margin/10: deepseek-v4.1-flash:free 87.5% to v2 (control v1-vs-v1 exactly 50.0%), agnes-2.5-flash 75.0% (control 50.0%); laguna-xs-2.1 and agnes-3.0-flash failed their controls and were dropped.
 
 ## Build and run
 

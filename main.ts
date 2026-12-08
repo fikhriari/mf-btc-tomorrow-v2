@@ -2,9 +2,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // Three parts, joined at the end: the call, the mechanism, the kill level.
-const CALL = "BTC slides to $45,500 by the 19:00 UTC FOMC close";
+const CALL = "BTC fades to $45,500 into the 19:00 UTC FOMC decision";
 const MECHANISM =
-  "the $115 million short squeeze that lifted price 19% off $40,832 is spent and spot bids never arrived, so a 25bp hike plus a higher 2027 dot plot strips the last bid";
+  "the 19% rebound was $115 million of short liquidations, not spot demand, so a 25bp hike with a hawkish 2027 dot plot finds no bid";
 const INVALIDATION = "Dead on a 1h close above $48,766.";
 
 const entry = `${CALL}: ${MECHANISM}. ${INVALIDATION}`;
